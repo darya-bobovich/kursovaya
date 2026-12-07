@@ -1,31 +1,34 @@
-drop table Отзыв
+use РедакцияЖурнала
 go
 
-drop table Реклама
+drop table if exists Отзыв
 go
 
-drop table СотрудникДляПубликации
+drop table if exists Реклама
 go
 
-drop table Публикация
+drop table if exists СотрудникДляПубликации
 go
 
-drop table Командировка
+drop table if exists Публикация
 go
 
-drop table Выпуск
+drop table if exists Командировка
 go
 
-drop table Рубрика
+drop table if exists Выпуск
 go
 
-drop table Сотрудник
+drop table if exists Рубрика
 go
 
-drop table Страна
+drop table if exists Сотрудник
 go
 
-drop table Должность
+drop table if exists Страна
+go
+
+drop table if exists Должность
 go
 
 create table Должность (
